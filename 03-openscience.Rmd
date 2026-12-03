@@ -1,0 +1,19 @@
+# OPEN SCIENCE
+  
+## IOpen, Transparent, Robust, Reproducible Research
+INSTRUCT is committed to supporting principles of Open Science. Open Science is a new, innovative initiative for psychology research and so things to keep changing. Some of the key principles are:
+* Registered Reports;
+* Pre-registering methods;
+* Transparent and replicable methods, analyses and manuscripts;
+* Open data;
+* Openly available publications and preprints.
+  
+Not all projects can be open at all stages, so we consider open sciences practices within each project. Also, because expectations are still changing in this area, we will have several discussions about how we can best incorporate Open Science principles into all INSTRUCT research. However, now we are trying to incorporate the following:
+* Any new projects conducted by INSTRUCT members are submitted as registered reports (see https://cos.io/rr/) or pre-registered (see https://osf.io/prereg/). 
+* New secondary data analyses conducted on existing databases are pre-registered (see https://osf.io/prereg/).
+* Data files, materials, and data analysis scripts (mostly using R) are uploaded to OSF (https://osf.io/) by the end of the project. Initially, these data files are restricted access amongst INSTRUCT members, but once ready for wider dissemination, then those files are shared more widely. Exceptions are made when sharing information violates ethical principles or intellectual property rights.
+* We are uploading preprints to the Psych-Archive (https://psyarxiv.com/) or Ed-Archive (https://edarxiv.org). Psych-Archive is preferred when contributing to psychology theory.
+* We are sharing thesis/dissertations and new manuscripts through Cambridge Apollo (although with some embargoes: https://www.repository.cam.ac.uk).
+* New posters and conference talks are being uploaded to OSF as well (e.g., https://osf.io/74n5r/ and https://osf.io/9b3th/).
+We are using the Open Science Framework (OSF: https://osf.io/) as one way to improve the transparency and replicability of INSTRUCT research. You should create an account on OSF when you join INSTRUCT.
+We have a variety of working documents on Teams® to help with the process of doing open science. Those will have specific resources as well as INSTRUCT procedures for creating pre-registrations, OSF project pages, and sharing data. 
