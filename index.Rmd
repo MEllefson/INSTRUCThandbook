@@ -5,7 +5,7 @@ date: "`r Sys.Date()`"
 site: bookdown::bookdown_site
 ---
 
-# General Information
+# GENERAL INFORMATION
   
 INSTRUCT Lab: Implementing New Student Thinking Resources Using Cognitive Theory 
 
