@@ -3,5 +3,9 @@ welcome-to-instruct
 diversity-and-inclusion
 effective-collaborations-use-shared-working-practices
 mistakes-are-expected-respected-inspected-corrected
-the-pool-of-tears
+technical-logistics
+instruct-microsoft-teams-channel
+your-private-teams-channel
+instruct-website
+access-michelles-diary
 a-caucus-race-and-a-long-tale
