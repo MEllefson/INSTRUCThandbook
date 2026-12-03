@@ -1,0 +1,111 @@
+# Ethics
+  
+It is important that ethical decision-making occurs throughout the research process. INSTRUCT Lab projects incorporate good ethical practices throughout the project. For tips on good ethical decision-making see the DECIDE Framework (Shaw et al., 2025, https://doi.org/10.31234/osf.io/c8ert)
+Image from: https://bsky.app/profile/hshawberry.bsky.social/post/3ltj6prrjp225 
+
+## Ethical Review
+Regardless of whether you are using existing data or collecting new data, it’s critical that you are aware of the ethical guidelines for research with human subjects. It is expected that you are aware and will comply with these guidelines. Please see:
+* Revised Ethical Guidelines for Educational Research (2018) of the British Educational Research Association (BERA) at https://www.bera.ac.uk/publication/ethical-guidelines-for-educational-research-2018;
+* The guidelines published by the Cambridge University Psychology Research Ethics Committee at https://www.bio.cam.ac.uk/psyres, which includes links to the published guidelines of the British Psychological Society (BPS) at https://www.bps.org.uk/news-and-policy/bps-code-ethics-and-conduct;
+* In addition, see the American Psychological Association’s (APA) Ethics Office at http://www.apa.org/ethics/.
+
+### All INSTRUCT projects require ethical review
+
+You will need to submit the project for ethical review to the Faculty of Education’s Ethics Committee or Cambridge Psychology Ethics Committee (whichever is more appropriate for the study). If you are using existing data, then your submission will be simpler, but you’ll still need to link to the ethics approval from the original project. 
+* Faculty of Education: https://www.vle.cam.ac.uk/course/view.php?id=252992 
+* Cambridge Psychology Ethics Committee: https://www.bio.cam.ac.uk/psyres
+
+Do note that Hale/Michelle will need to review and approve your Ethics forms before they are submitted. This process often takes longer than most students anticipate, so do plan ahead and start working on these early. Michelle reviews ethics applications regularly in as part of her membership on these university committees: (1) University Psychology Ethics Committee; (2) Psychology & Education Master’s Ethics Committee; (3) Faculty of Education Ethics Panel, and (4) School of Humanities and Social Sciences (former member). Given these roles, she is pedantic about the ethics submissions that come from INSTRUCT. Hale/Michelle will not compromise ethical standards to meet a deadline that hasn’t been prepared for in advance.
+
+#### Templates
+We are developing some templates for INSTRUCT information letters and consent forms. It’s important to remember that all documents that you produce for your research project need to comply with the University Identity Guidelines (see the University Identity section in the INSTRUCT Writing & Dissemination Handbook).
+
+#### DBS Checks
+If you plan to conduct research with children in the United Kingdom, then you will need to have a background check conducted by the Disclosure & Barring Service (https://www.gov.uk/government/organisations/disclosure-and-barring-service). You can find more information about this on your degree Moodle pages. 
+
+### Ethical review is NOT ethical approval
+
+Whether your project is reviewed through the Faculty of Education or the Cambridge Psychology Ethics Committee, a review does not equate to an approval. The reason is that the ethics committee is limited in any one review by what you present and their current knowledge. As such, from a legal point of view, ethical applications are only reviewed. Any formal correspondence that you share with participants and any dissemination must clarify that your ethics was ‘reviewed’ and not approved. 
+
+## Data Protection & Integrity
+
+One aspect of research ethics that can get overlooked is how the data are treated after they are collected. It is important that you look after and protect the data – adhering to practices that keep the data’s integrity and confidentiality. 
+
+It’s important that you de-identify your data as soon as possible. All data that you share with others should be de-identified. Further, if you share data beyond INSTRUCT, then it is good to add in further protections – both in the data file and how you write about your participants (e.g., not giving specific cities or counties where the data are collected). You should develop a data management plan before you start to collect your data (see Create a Data Management Plan below). 
+
+A great resource for getting your data ready to be shared openly is:
+• Towse, A. S., Ellis, D. A., & Towse, J. N. (2021). Making data meaningful: Guidelines for good quality open data. The Journal of Social Psychology, 161, 395-402. https://doi.org/10.1080/00224545.2021.1938811
+
+### Data/results are not yours alone
+
+It can often be the case that the work that we do with the data makes us feel as though we are the owners of it. In truth, the data are not owned by you, even if you are the holder of its intellectual property (see next section). The data that you have in your research are always due to others. That could be participants, funders, your supervisor, university, etc. View yourself at the steward of the dataset and that will help you make good choices along the way about how to look after and share it.
+
+If you are using data that you collected yourself, then you are the holder of the intellectual property rights and you will have the rights and responsibility to make good decisions to look after and share your data later. 
+
+If there are any funders of your research, then you need to acknowledge that funding in any dissemination (use logos for talks/slides/posters).
+
+### Using INSTRUCT databases
+If you are using an INSTRUCT database, then you are not the holder of the intellectual property. Any sharing and dissemination of the data relies on you adhering to the principles from the study that funded the research. The data you use will be the result of a lot of funding (hundreds of thousands of pounds) and a lot of other people have contributed to the project so that you can use the data. 
+
+You will have key responsibilities if you use a database.
+* Always suitably acknowledge the funding and others' contributions.
+* Adhere to the guidelines and data protection protocols for the project that produced the database.
+* Keep detailed notes and share them along with your data analyses and thesis/dissertation so that others can build on your work later. 
+
+At a minimum you should keep very detailed notes of what you did so that others can replicate it later. As we move forward, the goal is to upload any notes, data, R code and final thesis/dissertation submissions to an OSF site so that other INSTRUCT members who come after you can benefit. Hale/Michelle will usually encourage you to pursue a publication based on these data / analyses, but if you are not interested in that, then there will be sufficient detail for your work to be taken forward by others. To ensure that this procedure is followed, Hale/Michelle will not provide feedback on to-be-submitted work until all appropriate files have been uploaded to your private Teams® channel and/or OSF project page.
+
+### GDPR legislation 
+
+In addition, there is EU recent legislation (GDPR: General Data Protection Regulations) that will be relevant to INSTRUCT data. It’s important to get familiar with this legislation and what you need to do for your data storage to comply with it. One key thing to consider as a researcher is the difference between personal and sensitive data and how the inclusion of either one in your dataset impacts how you store/handle it. Some GDPR resources are: 
+* https://www.information-compliance.admin.cam.ac.uk/data-protection/guidance/research 
+* https://www.information-compliance.admin.cam.ac.uk/data-protection
+* https://mrc.ukri.org/news/blog/gdpr-research-changes/
+
+### Create a data management plan
+
+It is likely given current INSTRUCT research that your data will contain either personal and/or sensitive information about your participants. There are special guidelines for handling personal sensitive data. Before you start collecting data, it is important for you to create a plan for securely storing and accessing your data in a way that will help foster confidentiality.
+
+The Office for Scholarly Communication and the Research has some excellent resources and training events for creating a data management plan (see: https://www.data.cam.ac.uk/data-management-guide and https://www.data.cam.ac.uk/data-management-guide/creating-your-data/data-management-plan).
+
+One thing to remember – the data need to be kept in a secure location. Bringing paper data to coffee shops or storing data in an unlocked cupboard in your flat/accommodation or in your car’s boot is a bad idea. Never put paper data in your checked luggage on an airplane – always take it as carry on. 
+
+### Data quality = your reputation
+
+The quality of your dataset influences your reputation. If you keep sloppy data, then others might assume that you are a sloppy researcher. If you can’t keep careful track of your data, then others might assume that you can’t keep track of other details in your study. The more errors in your data, the more others might doubt your research capacity.
+
+We are all human and sometimes there are mistakes that can’t be avoided. Here are some tips to try to reduce errors and data loss.
+* digitised and backed up regularly.
+* Keep electronic copies of de-identified versions of your data in as many different locations as possible. 
+* If you have paper data, then digitise it as soon as possible to avoid the paper data getting lost.
+* If you have paper data, then consider making electronic versions of the paper itself (above and beyond entering the data).
+* Automate your data processing as much as possible using R Tidyverse protocols that reduce errors and foster later checking.	•	Keep very detailed notes about what happens when during your research. 
+* If you must enter data by hand:
+- Allow plenty of breaks, to avoid making mistakes.
+- Focus your attention on the data entry, minimise distractions in your area.
+- Do at least one full verification that the initial data entry was correct and at least one random check later.
+- Give yourself some time in between doing the data checks as that makes you more fresh and able to spot errors.
+
+## Intellectual Property
+
+Another element of ethics that often gets overlooked is how we treat the work of others (and by association how INSTRUCT work is treated). It is important for all INSTRUCT members to fully follow intellectual property norms, copyright and use University logos (including those from departments, research centres, and colleges) appropriately. These issues are described in more detail in the INSTRUCT Writing & Dissemination Handbook. 
+
+## Risk Assessment
+
+An important part of conducting any data collection, whether it is conducted at the University of Cambridge or away from Cambridge, is evaluating the potential risks. The university requires that a risk assessment be completed for all student research and for most research projects conducted outside of the University and all research conducted outside of the United Kingdom. Forms and initial guidance are available on the Faculty of Education website. There are further resources available through a variety of university offices and department. Up-to-date links are up on your course Moodle site.
+
+Any students applying to work away from Cambridge for more than 2 weeks also have to submit a completed risk assessment, regardless of whether this time away involves data collection or not (https://www.cambridgestudents.cam.ac.uk/your-course/postgraduate-study/your-student-status/work-away).
+
+It is important to remember that there are a variety of risks involved with collecting research data. Yes, of course, you need to keep things safe for your participants during the data collection itself, but it’s important to identify risks to your own safety and risks linked to data protection and data management. You should also consider how you will protect any vulnerable participant populations and how any potential misuse of open access data is prevented. 
+
+Hale/Michelle must review and approve your Risk Assessment forms before submission. Completing a risk assessment often takes longer than students anticipate, so be sure that you start working on it early to avoid trying to submit something rushed at the end. Michelle will not compromise on yours or participants safety to meet a deadline that hasn’t been prepared for in advance.
+
+## Submitting Completed Forms
+
+When and where to submit ethics and risk assessment forms will differ depending on the course that you are studying. Check on the Moodle site for your course or ask your course administrator if you have queries about the logistics of submission.
+
+### Get feedback before submitting
+
+Remember – all ethics and risk assessment forms should be submitted to Hale/Michelle well enough before a deadline so that she can give feedback and ask questions needed to co-sign your form. You should plan to get feedback about your ethical documents and risk assessments as part of your supervision time and not over email. Master’s students need to plan ahead so that they are having discussions about these submissions as part of those they do in the lead up to Essay 2 submissions. 
+
+### Recruiting participants
+Once your ethical checklist has been lodged with the Faculty and your Risk Assessment has been approved, then you are okay to start data collection. However, sometimes recruitment can be challenging. You can talk to others in INSTRUCT, including during meetings to get tips and ideas for successful/ethical recruitment. 

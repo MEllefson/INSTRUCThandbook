@@ -1,6 +1,6 @@
 # OPEN SCIENCE
   
-## IOpen, Transparent, Robust, Reproducible Research
+## Open, Transparent, Robust, Reproducible Research
 INSTRUCT is committed to supporting principles of Open Science. Open Science is a new, innovative initiative for psychology research and so things to keep changing. Some of the key principles are:
 * Registered Reports;
 * Pre-registering methods;
