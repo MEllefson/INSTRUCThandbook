@@ -1,6 +1,6 @@
 --- 
 title: "INSTRUCT Lab Handbook"
-author: "Michelle Ellefson"
+author: "Michelle R Ellefson"
 date: "`r Sys.Date()`"
 site: bookdown::bookdown_site
 ---
