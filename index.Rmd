@@ -9,6 +9,10 @@ site: bookdown::bookdown_site
   
 INSTRUCT Lab: Implementing New Student Thinking Resources Using Cognitive Theory 
 
+```{r echo=FALSE}
+  knitr::include_graphics("Images/INSTRUCTvalues.png") 
+```
+
 ## Welcome to INSTRUCT
 
 All students who do research with Prof Michelle Ellefson and/or Dr Hale Ögel-Balaban become members of INSTRUCT. We are excited to work with you on your journey of exploring research in Psychology of Education (cognitive science). 
@@ -45,4 +49,3 @@ We work at the cutting edge of knowledge in a detail-oriented field where learni
 *	INSTRUCT Lab Writing Handbook
 * INSTRUCT Expectations for Graduate Students
 * INSTRUCT AI Policy
-
