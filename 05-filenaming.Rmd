@@ -1,0 +1,27 @@
+# COMMON FILE NAMING
+
+Anytime multiple people collaborate, it is important for the files/folders that they share to be navigated easily. INSTRUCT has a common file naming policy to make collaboration efficient, foster good collaborative skills that each member can take to their next role, and to be an early test of your ability to attend to fine details (note – attending to detail is a critical skill for research career success). 
+
+Image from: https://twitter.com/ErrantScience/status/1735995846053818761
+
+Watch this short video for reasons why having a file naming system is vital: https://www.youtube.com/watch?v=ES1LTlnpLMk
+
+## General Principles
+INSTRUCT is now large enough that we need to agree to a file naming protocol. Basic principles that we agreed for naming files are:
+* Files include the date at the beginning or end. That date uses ISO format (yyyymmdd, e.g., Halloween in 2019 would be 20191031).
+* File names should be as brief as possible, while still being descriptive.
+* Do not use spaces, punctuation or special characters (e.g., -, &, *, %, >, <).
+* Use capitalization to help with naming (e.g., SupervisionNotes_20191031).
+* Version numbers can be used (e.g., Chapter1_v1), but dates are preferred (e.g., Chapter1_20191031).
+* Files that have received feedback from Hale will have _hob added to the end of the file name; feedback from Michelle will have _mre (e.g., SamSmith_Chapter5_20191031.docx was submitted, comments from Hale on this file would be named SamSmith_Chapter5_20191031_hob.docx, Michelle on this file would be named SamSmith_Chapter5_20191031_mre.docx).
+Good file naming and project structure is very important for you and for your collaborators. Danielle Navarro has some excellent tips here – https://slides.djnavarro.net/project-structure/#1
+
+## Detailed Instructions
+
+Hale/Michelle will take a copy of the file that you submitted for feedback during your supervision and work on it offline. They have one large folder where they keep these files on their own machines. To make it easier for them to navigate that large folder (and more easily find your work), use only this format for all files that you are submitting for feedback.
+FirstSurname_FileDescription_ISOdate 
+(e.g., SamSmith_Chapter5_20191031.docx)
+As above:
+* Do not use any spaces or dashes.
+* Do use capitalisation to help with naming.
+* Use both your first and surname as names overlap over time.

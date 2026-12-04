@@ -40,4 +40,9 @@ INSTRUCT members want to conduct research that is:
   
 We work at the cutting edge of knowledge in a detail-oriented field where learning is by doing. This means that mistakes are common. All INSTRUCT work is carefully checked for mistakes, because we all make them (including Prof Ellefson and Dr Ögel-Balaban!). We pay great attention to detail in all aspects of our work and dissemination because the quality of our work impacts our reputation. Making mistakes is part of learning to do science. The key is to correct any mistakes we find and to keep looking out for them in all stages of the research process.  
 
+## Other INSTRUCT Handbooks and Resources
+
+*	INSTRUCT Lab Writing Handbook
+* INSTRUCT Expectations for Graduate Students
+* INSTRUCT AI Policy
 
