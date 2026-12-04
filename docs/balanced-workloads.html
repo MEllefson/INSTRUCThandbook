@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="" xml:lang="">
+<head>
+
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <title>Chapter 10 BALANCED WORKLOADS | INSTRUCT Lab Handbook</title>
+  <meta name="description" content="Chapter 10 BALANCED WORKLOADS | INSTRUCT Lab Handbook" />
+  <meta name="generator" content="bookdown 0.48 and GitBook 2.6.7" />
+
+  <meta property="og:title" content="Chapter 10 BALANCED WORKLOADS | INSTRUCT Lab Handbook" />
+  <meta property="og:type" content="book" />
+  
+  
+  
+
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Chapter 10 BALANCED WORKLOADS | INSTRUCT Lab Handbook" />
+  
+  
+  
+
+<meta name="author" content="Michelle Ellefson" />
+
+
+<meta name="date" content="2026-12-04" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+  
+  
+<link rel="prev" href="supervision-submissions.html"/>
+<link rel="next" href="support-networks.html"/>
+<script src="libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/fuse.js@6.4.6/dist/fuse.min.js"></script>
+<link href="libs/gitbook-2.6.7/css/style.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-table.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-bookdown.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-highlight.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-search.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-fontsettings.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-clipboard.css" rel="stylesheet" />
+
+
+
+
+
+
+
+
+<link href="libs/anchor-sections-1.1.0/anchor-sections.css" rel="stylesheet" />
+<link href="libs/anchor-sections-1.1.0/anchor-sections-hash.css" rel="stylesheet" />
+<script src="libs/anchor-sections-1.1.0/anchor-sections.js"></script>
+
+
+
+<style type="text/css">
+  
+  div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+</style>
+
+<link rel="stylesheet" href="style.css" type="text/css" />
+</head>
+
+<body>
+
+
+
+  <div class="book without-animation with-summary font-size-2 font-family-1" data-basepath=".">
+
+    <div class="book-summary">
+      <nav role="navigation">
+
+<ul class="summary">
+<li><a href="./">INSTRUCT Handbook</a></li>
+
+<li class="divider"></li>
+<li class="chapter" data-level="1" data-path="index.html"><a href="index.html"><i class="fa fa-check"></i><b>1</b> GENERAL INFORMATION</a>
+<ul>
+<li class="chapter" data-level="1.1" data-path="index.html"><a href="index.html#welcome-to-instruct"><i class="fa fa-check"></i><b>1.1</b> Welcome to INSTRUCT</a></li>
+<li class="chapter" data-level="1.2" data-path="index.html"><a href="index.html#diversity-and-inclusion"><i class="fa fa-check"></i><b>1.2</b> Diversity and Inclusion</a></li>
+<li class="chapter" data-level="1.3" data-path="index.html"><a href="index.html#effective-collaborations-use-shared-working-practices"><i class="fa fa-check"></i><b>1.3</b> Effective Collaborations Use Shared Working Practices</a></li>
+<li class="chapter" data-level="1.4" data-path="index.html"><a href="index.html#mistakes-are-expected-respected-inspected-corrected"><i class="fa fa-check"></i><b>1.4</b> Mistakes are: Expected, Respected, Inspected, Corrected</a></li>
+<li class="chapter" data-level="1.5" data-path="index.html"><a href="index.html#other-instruct-handbooks-and-resources"><i class="fa fa-check"></i><b>1.5</b> Other INSTRUCT Handbooks and Resources</a></li>
+</ul></li>
+<li class="chapter" data-level="2" data-path="technical-logistics.html"><a href="technical-logistics.html"><i class="fa fa-check"></i><b>2</b> TECHNICAL LOGISTICS</a>
+<ul>
+<li class="chapter" data-level="2.1" data-path="technical-logistics.html"><a href="technical-logistics.html#instruct-microsoft-teams-channel"><i class="fa fa-check"></i><b>2.1</b> INSTRUCT Microsoft Teams® Channel</a></li>
+<li class="chapter" data-level="2.2" data-path="technical-logistics.html"><a href="technical-logistics.html#your-private-teams-channel"><i class="fa fa-check"></i><b>2.2</b> Your Private Teams® Channel</a></li>
+<li class="chapter" data-level="2.3" data-path="technical-logistics.html"><a href="technical-logistics.html#instruct-website"><i class="fa fa-check"></i><b>2.3</b> INSTRUCT Website</a></li>
+<li class="chapter" data-level="2.4" data-path="technical-logistics.html"><a href="technical-logistics.html#access-michelles-diary"><i class="fa fa-check"></i><b>2.4</b> Access Michelle’s Diary</a></li>
+</ul></li>
+<li class="chapter" data-level="3" data-path="open-science.html"><a href="open-science.html"><i class="fa fa-check"></i><b>3</b> OPEN SCIENCE</a>
+<ul>
+<li class="chapter" data-level="3.1" data-path="open-science.html"><a href="open-science.html#open-transparent-robust-reproducible-research"><i class="fa fa-check"></i><b>3.1</b> Open, Transparent, Robust, Reproducible Research</a></li>
+</ul></li>
+<li class="chapter" data-level="4" data-path="ethics.html"><a href="ethics.html"><i class="fa fa-check"></i><b>4</b> ETHICS</a>
+<ul>
+<li class="chapter" data-level="4.1" data-path="ethics.html"><a href="ethics.html#ethical-review"><i class="fa fa-check"></i><b>4.1</b> Ethical Review</a>
+<ul>
+<li class="chapter" data-level="4.1.1" data-path="ethics.html"><a href="ethics.html#all-instruct-projects-require-ethical-review"><i class="fa fa-check"></i><b>4.1.1</b> All INSTRUCT projects require ethical review</a></li>
+<li class="chapter" data-level="4.1.2" data-path="ethics.html"><a href="ethics.html#ethical-review-is-not-ethical-approval"><i class="fa fa-check"></i><b>4.1.2</b> Ethical review is NOT ethical approval</a></li>
+</ul></li>
+<li class="chapter" data-level="4.2" data-path="ethics.html"><a href="ethics.html#data-protection-integrity"><i class="fa fa-check"></i><b>4.2</b> Data Protection &amp; Integrity</a>
+<ul>
+<li class="chapter" data-level="4.2.1" data-path="ethics.html"><a href="ethics.html#dataresults-are-not-yours-alone"><i class="fa fa-check"></i><b>4.2.1</b> Data/results are not yours alone</a></li>
+<li class="chapter" data-level="4.2.2" data-path="ethics.html"><a href="ethics.html#using-instruct-databases"><i class="fa fa-check"></i><b>4.2.2</b> Using INSTRUCT databases</a></li>
+<li class="chapter" data-level="4.2.3" data-path="ethics.html"><a href="ethics.html#gdpr-legislation"><i class="fa fa-check"></i><b>4.2.3</b> GDPR legislation</a></li>
+<li class="chapter" data-level="4.2.4" data-path="ethics.html"><a href="ethics.html#create-a-data-management-plan"><i class="fa fa-check"></i><b>4.2.4</b> Create a data management plan</a></li>
+<li class="chapter" data-level="4.2.5" data-path="ethics.html"><a href="ethics.html#data-quality-your-reputation"><i class="fa fa-check"></i><b>4.2.5</b> Data quality = your reputation</a></li>
+</ul></li>
+<li class="chapter" data-level="4.3" data-path="ethics.html"><a href="ethics.html#intellectual-property"><i class="fa fa-check"></i><b>4.3</b> Intellectual Property</a></li>
+<li class="chapter" data-level="4.4" data-path="ethics.html"><a href="ethics.html#risk-assessment"><i class="fa fa-check"></i><b>4.4</b> Risk Assessment</a></li>
+<li class="chapter" data-level="4.5" data-path="ethics.html"><a href="ethics.html#submitting-completed-forms"><i class="fa fa-check"></i><b>4.5</b> Submitting Completed Forms</a>
+<ul>
+<li class="chapter" data-level="4.5.1" data-path="ethics.html"><a href="ethics.html#get-feedback-before-submitting"><i class="fa fa-check"></i><b>4.5.1</b> Get feedback before submitting</a></li>
+<li class="chapter" data-level="4.5.2" data-path="ethics.html"><a href="ethics.html#recruiting-participants"><i class="fa fa-check"></i><b>4.5.2</b> Recruiting participants</a></li>
+</ul></li>
+</ul></li>
+<li class="chapter" data-level="5" data-path="common-file-naming.html"><a href="common-file-naming.html"><i class="fa fa-check"></i><b>5</b> COMMON FILE NAMING</a>
+<ul>
+<li class="chapter" data-level="5.1" data-path="common-file-naming.html"><a href="common-file-naming.html#general-principles"><i class="fa fa-check"></i><b>5.1</b> General Principles</a></li>
+<li class="chapter" data-level="5.2" data-path="common-file-naming.html"><a href="common-file-naming.html#detailed-instructions"><i class="fa fa-check"></i><b>5.2</b> Detailed Instructions</a></li>
+</ul></li>
+<li class="chapter" data-level="6" data-path="email-teams-messaging.html"><a href="email-teams-messaging.html"><i class="fa fa-check"></i><b>6</b> EMAIL / TEAMS® MESSAGING</a>
+<ul>
+<li class="chapter" data-level="6.1" data-path="email-teams-messaging.html"><a href="email-teams-messaging.html#communicate-with-teams"><i class="fa fa-check"></i><b>6.1</b> Communicate with Teams®</a>
+<ul>
+<li class="chapter" data-level="6.1.1" data-path="email-teams-messaging.html"><a href="email-teams-messaging.html#general-principles-1"><i class="fa fa-check"></i><b>6.1.1</b> General principles</a></li>
+</ul></li>
+<li class="chapter" data-level="6.2" data-path="email-teams-messaging.html"><a href="email-teams-messaging.html#learn-more-with-less-messaging"><i class="fa fa-check"></i><b>6.2</b> Learn More with Less Messaging</a>
+<ul>
+<li class="chapter" data-level="6.2.1" data-path="email-teams-messaging.html"><a href="email-teams-messaging.html#ask-someone-else-first"><i class="fa fa-check"></i><b>6.2.1</b> Ask someone else first</a></li>
+<li class="chapter" data-level="6.2.2" data-path="email-teams-messaging.html"><a href="email-teams-messaging.html#use-in-person-communication"><i class="fa fa-check"></i><b>6.2.2</b> Use in-person communication</a></li>
+</ul></li>
+<li class="chapter" data-level="6.3" data-path="email-teams-messaging.html"><a href="email-teams-messaging.html#write-clear-effective-messages"><i class="fa fa-check"></i><b>6.3</b> Write Clear &amp; Effective Messages</a>
+<ul>
+<li class="chapter" data-level="6.3.1" data-path="email-teams-messaging.html"><a href="email-teams-messaging.html#make-urgencyquestions-clear"><i class="fa fa-check"></i><b>6.3.1</b> Make urgency/questions clear</a></li>
+<li class="chapter" data-level="6.3.2" data-path="email-teams-messaging.html"><a href="email-teams-messaging.html#assume-replies-take-time"><i class="fa fa-check"></i><b>6.3.2</b> Assume replies take time</a></li>
+<li class="chapter" data-level="6.3.3" data-path="email-teams-messaging.html"><a href="email-teams-messaging.html#misreading-messages-is-possible"><i class="fa fa-check"></i><b>6.3.3</b> Misreading messages is possible</a></li>
+</ul></li>
+<li class="chapter" data-level="6.4" data-path="email-teams-messaging.html"><a href="email-teams-messaging.html#respect-disconnection-times"><i class="fa fa-check"></i><b>6.4</b> Respect Disconnection Times</a></li>
+</ul></li>
+<li class="chapter" data-level="7" data-path="instruct-lab-meetings.html"><a href="instruct-lab-meetings.html"><i class="fa fa-check"></i><b>7</b> INSTRUCT LAB MEETINGS</a>
+<ul>
+<li class="chapter" data-level="7.1" data-path="instruct-lab-meetings.html"><a href="instruct-lab-meetings.html#history-purpose"><i class="fa fa-check"></i><b>7.1</b> History &amp; Purpose</a></li>
+<li class="chapter" data-level="7.2" data-path="instruct-lab-meetings.html"><a href="instruct-lab-meetings.html#micro-tutorials"><i class="fa fa-check"></i><b>7.2</b> Micro-Tutorials</a>
+<ul>
+<li class="chapter" data-level="7.2.1" data-path="instruct-lab-meetings.html"><a href="instruct-lab-meetings.html#structure"><i class="fa fa-check"></i><b>7.2.1</b> Structure</a></li>
+<li class="chapter" data-level="7.2.2" data-path="instruct-lab-meetings.html"><a href="instruct-lab-meetings.html#aims"><i class="fa fa-check"></i><b>7.2.2</b> Aims</a></li>
+<li class="chapter" data-level="7.2.3" data-path="instruct-lab-meetings.html"><a href="instruct-lab-meetings.html#topics"><i class="fa fa-check"></i><b>7.2.3</b> Topics</a></li>
+<li class="chapter" data-level="7.2.4" data-path="instruct-lab-meetings.html"><a href="instruct-lab-meetings.html#archive"><i class="fa fa-check"></i><b>7.2.4</b> Archive</a></li>
+</ul></li>
+<li class="chapter" data-level="7.3" data-path="instruct-lab-meetings.html"><a href="instruct-lab-meetings.html#research-rundowns"><i class="fa fa-check"></i><b>7.3</b> Research Rundowns</a>
+<ul>
+<li class="chapter" data-level="7.3.1" data-path="instruct-lab-meetings.html"><a href="instruct-lab-meetings.html#structure-1"><i class="fa fa-check"></i><b>7.3.1</b> Structure</a></li>
+<li class="chapter" data-level="7.3.2" data-path="instruct-lab-meetings.html"><a href="instruct-lab-meetings.html#aims-1"><i class="fa fa-check"></i><b>7.3.2</b> Aims</a></li>
+</ul></li>
+<li class="chapter" data-level="7.4" data-path="instruct-lab-meetings.html"><a href="instruct-lab-meetings.html#instruct-meeting-engagement"><i class="fa fa-check"></i><b>7.4</b> INSTRUCT Meeting Engagement</a>
+<ul>
+<li class="chapter" data-level="7.4.1" data-path="instruct-lab-meetings.html"><a href="instruct-lab-meetings.html#active-in-person-engagement"><i class="fa fa-check"></i><b>7.4.1</b> Active, in-person engagement</a></li>
+<li class="chapter" data-level="7.4.2" data-path="instruct-lab-meetings.html"><a href="instruct-lab-meetings.html#feedback-opportunities"><i class="fa fa-check"></i><b>7.4.2</b> Feedback opportunities</a></li>
+<li class="chapter" data-level="7.4.3" data-path="instruct-lab-meetings.html"><a href="instruct-lab-meetings.html#research-support-network-development"><i class="fa fa-check"></i><b>7.4.3</b> Research (support) network development</a></li>
+<li class="chapter" data-level="7.4.4" data-path="instruct-lab-meetings.html"><a href="instruct-lab-meetings.html#regular-attendance"><i class="fa fa-check"></i><b>7.4.4</b> Regular attendance</a></li>
+<li class="chapter" data-level="7.4.5" data-path="instruct-lab-meetings.html"><a href="instruct-lab-meetings.html#meeting-chairs"><i class="fa fa-check"></i><b>7.4.5</b> Meeting chairs</a></li>
+<li class="chapter" data-level="7.4.6" data-path="instruct-lab-meetings.html"><a href="instruct-lab-meetings.html#social-events"><i class="fa fa-check"></i><b>7.4.6</b> Social events</a></li>
+<li class="chapter" data-level="7.4.7" data-path="instruct-lab-meetings.html"><a href="instruct-lab-meetings.html#continued-involvement"><i class="fa fa-check"></i><b>7.4.7</b> Continued involvement</a></li>
+</ul></li>
+<li class="chapter" data-level="7.5" data-path="instruct-lab-meetings.html"><a href="instruct-lab-meetings.html#chairing-roles"><i class="fa fa-check"></i><b>7.5</b> Chairing Roles</a></li>
+</ul></li>
+<li class="chapter" data-level="8" data-path="supervisions.html"><a href="supervisions.html"><i class="fa fa-check"></i><b>8</b> SUPERVISIONS</a>
+<ul>
+<li class="chapter" data-level="8.1" data-path="supervisions.html"><a href="supervisions.html#one-to-one-supervision-time"><i class="fa fa-check"></i><b>8.1</b> One-to-One Supervision Time</a>
+<ul>
+<li class="chapter" data-level="8.1.1" data-path="supervisions.html"><a href="supervisions.html#shadow-time-is-the-work-to-prepare-for-your-supervision."><i class="fa fa-check"></i><b>8.1.1</b> Shadow time is the work to prepare for your supervision.</a></li>
+<li class="chapter" data-level="8.1.2" data-path="supervisions.html"><a href="supervisions.html#additional-supervision-time"><i class="fa fa-check"></i><b>8.1.2</b> Additional supervision time</a></li>
+<li class="chapter" data-level="8.1.3" data-path="supervisions.html"><a href="supervisions.html#extensions"><i class="fa fa-check"></i><b>8.1.3</b> Extensions</a></li>
+<li class="chapter" data-level="8.1.4" data-path="supervisions.html"><a href="supervisions.html#fourth-year-doctoral-students"><i class="fa fa-check"></i><b>8.1.4</b> Fourth year doctoral students</a></li>
+<li class="chapter" data-level="8.1.5" data-path="supervisions.html"><a href="supervisions.html#university-resources-to-support-your-supervision-time"><i class="fa fa-check"></i><b>8.1.5</b> University resources to support your supervision time</a></li>
+<li class="chapter" data-level="8.1.6" data-path="supervisions.html"><a href="supervisions.html#practicalities"><i class="fa fa-check"></i><b>8.1.6</b> Practicalities</a></li>
+</ul></li>
+<li class="chapter" data-level="8.2" data-path="supervisions.html"><a href="supervisions.html#logistics"><i class="fa fa-check"></i><b>8.2</b> Logistics</a>
+<ul>
+<li class="chapter" data-level="8.2.1" data-path="supervisions.html"><a href="supervisions.html#long-vacation"><i class="fa fa-check"></i><b>8.2.1</b> Long Vacation</a></li>
+<li class="chapter" data-level="8.2.2" data-path="supervisions.html"><a href="supervisions.html#no-supervisions-in-august"><i class="fa fa-check"></i><b>8.2.2</b> No supervisions in August</a></li>
+<li class="chapter" data-level="8.2.3" data-path="supervisions.html"><a href="supervisions.html#extensions-1"><i class="fa fa-check"></i><b>8.2.3</b> Extensions</a></li>
+</ul></li>
+<li class="chapter" data-level="8.3" data-path="supervisions.html"><a href="supervisions.html#getting-permission-to-work-away-from-cambridge"><i class="fa fa-check"></i><b>8.3</b> Getting permission to work away from Cambridge</a></li>
+</ul></li>
+<li class="chapter" data-level="9" data-path="supervision-submissions.html"><a href="supervision-submissions.html"><i class="fa fa-check"></i><b>9</b> SUPERVISION SUBMISSIONS</a>
+<ul>
+<li class="chapter" data-level="9.1" data-path="supervision-submissions.html"><a href="supervision-submissions.html#supervision-notes"><i class="fa fa-check"></i><b>9.1</b> Supervision Notes</a></li>
+<li class="chapter" data-level="9.2" data-path="supervision-submissions.html"><a href="supervision-submissions.html#submission-deadlines"><i class="fa fa-check"></i><b>9.2</b> Submission Deadlines</a>
+<ul>
+<li class="chapter" data-level="9.2.1" data-path="supervision-submissions.html"><a href="supervision-submissions.html#feedback-on-submitted-work"><i class="fa fa-check"></i><b>9.2.1</b> Feedback on submitted work</a></li>
+<li class="chapter" data-level="9.2.2" data-path="supervision-submissions.html"><a href="supervision-submissions.html#no-submissions-over-15000-words-without-prior-supervisor-approval"><i class="fa fa-check"></i><b>9.2.2</b> No submissions over 15,000 words without prior supervisor approval</a></li>
+</ul></li>
+</ul></li>
+<li class="chapter" data-level="10" data-path="balanced-workloads.html"><a href="balanced-workloads.html"><i class="fa fa-check"></i><b>10</b> BALANCED WORKLOADS</a>
+<ul>
+<li class="chapter" data-level="10.1" data-path="balanced-workloads.html"><a href="balanced-workloads.html#keep-connected"><i class="fa fa-check"></i><b>10.1</b> Keep Connected</a></li>
+<li class="chapter" data-level="10.2" data-path="balanced-workloads.html"><a href="balanced-workloads.html#consider-and-prioritise-individual-goals"><i class="fa fa-check"></i><b>10.2</b> Consider and Prioritise Individual Goals</a></li>
+<li class="chapter" data-level="10.3" data-path="balanced-workloads.html"><a href="balanced-workloads.html#academia-is-a-culture-of-overworking-but-you-can-find-balance"><i class="fa fa-check"></i><b>10.3</b> Academia is a Culture of Overworking … but You CAN Find Balance</a></li>
+</ul></li>
+<li class="chapter" data-level="11" data-path="support-networks.html"><a href="support-networks.html"><i class="fa fa-check"></i><b>11</b> SUPPORT NETWORKS</a>
+<ul>
+<li class="chapter" data-level="11.1" data-path="support-networks.html"><a href="support-networks.html#suitable-networks"><i class="fa fa-check"></i><b>11.1</b> Suitable Networks</a></li>
+<li class="chapter" data-level="11.2" data-path="support-networks.html"><a href="support-networks.html#events-in-cambridge"><i class="fa fa-check"></i><b>11.2</b> Events in Cambridge</a>
+<ul>
+<li class="chapter" data-level="11.2.1" data-path="support-networks.html"><a href="support-networks.html#faculty-resources"><i class="fa fa-check"></i><b>11.2.1</b> Faculty resources</a></li>
+<li class="chapter" data-level="11.2.2" data-path="support-networks.html"><a href="support-networks.html#college-resources"><i class="fa fa-check"></i><b>11.2.2</b> College resources</a></li>
+<li class="chapter" data-level="11.2.3" data-path="support-networks.html"><a href="support-networks.html#university-resources"><i class="fa fa-check"></i><b>11.2.3</b> University resources</a></li>
+<li class="chapter" data-level="11.2.4" data-path="support-networks.html"><a href="support-networks.html#beyond-cambridge"><i class="fa fa-check"></i><b>11.2.4</b> Beyond Cambridge</a></li>
+</ul></li>
+<li class="chapter" data-level="11.3" data-path="support-networks.html"><a href="support-networks.html#preventing-difficulty"><i class="fa fa-check"></i><b>11.3</b> Preventing Difficulty</a>
+<ul>
+<li class="chapter" data-level="11.3.1" data-path="support-networks.html"><a href="support-networks.html#avoid-isolation"><i class="fa fa-check"></i><b>11.3.1</b> Avoid isolation</a></li>
+<li class="chapter" data-level="11.3.2" data-path="support-networks.html"><a href="support-networks.html#get-mental-health-support"><i class="fa fa-check"></i><b>11.3.2</b> Get mental health support</a></li>
+<li class="chapter" data-level="11.3.3" data-path="support-networks.html"><a href="support-networks.html#supervisors-care"><i class="fa fa-check"></i><b>11.3.3</b> Supervisors care</a></li>
+<li class="chapter" data-level="11.3.4" data-path="support-networks.html"><a href="support-networks.html#normalise-the-phd-experience"><i class="fa fa-check"></i><b>11.3.4</b> Normalise the PhD experience</a></li>
+</ul></li>
+</ul></li>
+<li class="chapter" data-level="12" data-path="viva-preparation.html"><a href="viva-preparation.html"><i class="fa fa-check"></i><b>12</b> VIVA PREPARATION</a>
+<ul>
+<li class="chapter" data-level="12.1" data-path="viva-preparation.html"><a href="viva-preparation.html#upgrade-viva"><i class="fa fa-check"></i><b>12.1</b> Upgrade Viva</a>
+<ul>
+<li class="chapter" data-level="12.1.1" data-path="viva-preparation.html"><a href="viva-preparation.html#selecting-assessors"><i class="fa fa-check"></i><b>12.1.1</b> Selecting assessors</a></li>
+<li class="chapter" data-level="12.1.2" data-path="viva-preparation.html"><a href="viva-preparation.html#upgrade-viva-submissions"><i class="fa fa-check"></i><b>12.1.2</b> Upgrade viva submissions</a></li>
+<li class="chapter" data-level="12.1.3" data-path="viva-preparation.html"><a href="viva-preparation.html#mock-viva"><i class="fa fa-check"></i><b>12.1.3</b> Mock viva</a></li>
+<li class="chapter" data-level="12.1.4" data-path="viva-preparation.html"><a href="viva-preparation.html#during-the-viva"><i class="fa fa-check"></i><b>12.1.4</b> During the viva</a></li>
+</ul></li>
+<li class="chapter" data-level="12.2" data-path="viva-preparation.html"><a href="viva-preparation.html#final-viva"><i class="fa fa-check"></i><b>12.2</b> Final Viva</a>
+<ul>
+<li class="chapter" data-level="12.2.1" data-path="viva-preparation.html"><a href="viva-preparation.html#selecting-examiners"><i class="fa fa-check"></i><b>12.2.1</b> Selecting examiners</a></li>
+<li class="chapter" data-level="12.2.2" data-path="viva-preparation.html"><a href="viva-preparation.html#mock-viva-1"><i class="fa fa-check"></i><b>12.2.2</b> Mock viva</a></li>
+<li class="chapter" data-level="12.2.3" data-path="viva-preparation.html"><a href="viva-preparation.html#during-the-viva-1"><i class="fa fa-check"></i><b>12.2.3</b> During the viva</a></li>
+</ul></li>
+<li class="chapter" data-level="12.3" data-path="viva-preparation.html"><a href="viva-preparation.html#realistic-timelines"><i class="fa fa-check"></i><b>12.3</b> Realistic Timelines</a></li>
+</ul></li>
+<li class="chapter" data-level="13" data-path="reference-letters.html"><a href="reference-letters.html"><i class="fa fa-check"></i><b>13</b> REFERENCE LETTERS</a>
+<ul>
+<li class="chapter" data-level="13.1" data-path="reference-letters.html"><a href="reference-letters.html#confirm-due-date-in-writing"><i class="fa fa-check"></i><b>13.1</b> Confirm Due Date in Writing</a></li>
+<li class="chapter" data-level="13.2" data-path="reference-letters.html"><a href="reference-letters.html#upload-instructions-information"><i class="fa fa-check"></i><b>13.2</b> Upload Instructions &amp; Information</a></li>
+<li class="chapter" data-level="13.3" data-path="reference-letters.html"><a href="reference-letters.html#send-reminder-just-before-deadline"><i class="fa fa-check"></i><b>13.3</b> Send Reminder Just Before Deadline</a></li>
+<li class="chapter" data-level="13.4" data-path="reference-letters.html"><a href="reference-letters.html#useful-information"><i class="fa fa-check"></i><b>13.4</b> Useful Information</a>
+<ul>
+<li class="chapter" data-level="13.4.1" data-path="reference-letters.html"><a href="reference-letters.html#strong-references-are-tailored-detailed"><i class="fa fa-check"></i><b>13.4.1</b> Strong references are tailored &amp; detailed</a></li>
+<li class="chapter" data-level="13.4.2" data-path="reference-letters.html"><a href="reference-letters.html#tips"><i class="fa fa-check"></i><b>13.4.2</b> Tips</a></li>
+</ul></li>
+</ul></li>
+<li class="divider"></li>
+<li><a href="https://github.com/rstudio/bookdown" target="blank">Published with bookdown</a></li>
+</ul>
+
+      </nav>
+    </div>
+
+    <div class="book-body">
+      <div class="body-inner">
+        <div class="book-header" role="navigation">
+          <h1>
+            <i class="fa fa-circle-o-notch fa-spin"></i><a href="./">INSTRUCT Lab Handbook</a>
+          </h1>
+        </div>
+
+        <div class="page-wrapper" tabindex="-1" role="main">
+          <div class="page-inner">
+
+            <section class="normal" id="section-">
+<div id="balanced-workloads" class="section level1 hasAnchor" number="10">
+<h1><span class="header-section-number">Chapter 10</span> BALANCED WORKLOADS<a href="balanced-workloads.html#balanced-workloads" class="anchor-section" aria-label="Anchor link to header"></a></h1>
+<p>This chapter is mostly for graduate students, especially those doing a doctoral degree.</p>
+<div id="keep-connected" class="section level2 hasAnchor" number="10.1">
+<h2><span class="header-section-number">10.1</span> Keep Connected<a href="balanced-workloads.html#keep-connected" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>A lot of graduate programmes and research groups have something that they call ‘facetime’. By ‘facetime’ they mean the amount of time that others see your face. In other words – how much you are seen working. Cambridge and the Faculty of Education are flexible about this idea because of the realisation that not all good working happens at a university desk. Some of us work best when we can’t be interrupted, some of us work best when we are surrounded by others toiling away.</p>
+<p>Aside from INSTRUCT meetings and your supervisions, Hale/Michelle are not overly prescriptive about how much time you should be spending in the Faculty. But you do need to realise that you are here to be part of a research/academic community, and you are expected to be spending plenty of time in academic environments so that you can learn more about the subtleties of research/academic culture as well as just generally learning new things.</p>
+<p>Hale/Michelle find that they need plenty of un-interruptible time to be productive in their own research and so they do not always work in the Faculty. However, there is a balance between lone working and facetime. How to balance that link probably depends on your goals and how much you need the availability heuristic to work in your favour.</p>
+<p>Full-time students tend to find this balance a little easier to make, but part-time students will have to consider carefully how to balance research with other non-Cambridge commitments. If you are working full-time alongside of doing a doctoral degree, then it can be a real challenge – BUT – you are here to become part of a research community so before you agree to pursue doctoral work on a part-time basis, you should think about how you are going to engage with the academic/research community and you should have a conversation with Hale/Michelle about how you will arrange your schedule to make that feasible. If you can’t honestly commit to regular time spent with researchers in INSTRUCT, then it is likely that we are not a good fit for you.</p>
+</div>
+<div id="consider-and-prioritise-individual-goals" class="section level2 hasAnchor" number="10.2">
+<h2><span class="header-section-number">10.2</span> Consider and Prioritise Individual Goals<a href="balanced-workloads.html#consider-and-prioritise-individual-goals" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>The goals that you have for your time here at Cambridge as well as after you graduate are likely to be continually shifting. It’s easy to focus only on what it takes to finish your degree and not what skills are going to be necessary for the career you pursue after graduation. It’s important for you to set goals that are both about your degree and your life after Cambridge and to have them close at hand when you are planning and managing your workload.</p>
+<p>D. Stephen Lindsay at the University of Victoria in Canada recently published advice for graduate students about goals to set for yourself if you want to stay in academia (<a href="https://onlineacademiccommunity.uvic.ca/lindsaylab/wp-content/uploads/sites/4861/2020/07/Goals-for-Academia-2018.pdf" class="uri">https://onlineacademiccommunity.uvic.ca/lindsaylab/wp-content/uploads/sites/4861/2020/07/Goals-for-Academia-2018.pdf</a>). If you want to stay in academia, then it’s important to realise that your competitors in the academic job market are setting the goals like those laid out in in this advice. If you see yourself working outside of academia (where there are some very important and worthwhile careers), then figure out what it takes to get into those roles and make that a key part of the goals that you set for yourself.</p>
+<p>Here are the key goals from Prof Lindsay’s advice:
+* Publish.
+* Cultivate your supervisor’s appreciation of your abilities. • Network.
+* Get funding.
+* Develop and document teaching.</p>
+<p>Even if you aren’t interested in working in academia, have a look at Prof Lindsay’s advice because it does an excellent job of making clearer some of the cultural expectations of academia.</p>
+</div>
+<div id="academia-is-a-culture-of-overworking-but-you-can-find-balance" class="section level2 hasAnchor" number="10.3">
+<h2><span class="header-section-number">10.3</span> Academia is a Culture of Overworking … but You CAN Find Balance<a href="balanced-workloads.html#academia-is-a-culture-of-overworking-but-you-can-find-balance" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>The truth is that academia is an environment of high expectations and overworking. There are a variety of factors driving that cultural norm – some of which are arguably unhealthy and need to change. If you see yourself continuing in academia beyond your doctoral degree, then you will have to come to terms with how you work and when/if you can occasionally overwork without damaging your health.</p>
+<p>You will work hard, but one of the benefits of academia is that you get to have some say in when/how you set up your own working. However, be careful not to equate this flexibility to always working – instead figure out when you can be most productive and try to work during those times.</p>
+<p>Tweet from <a href="https://twitter.com/AdamMGrant/status/1439246386529247239" class="uri">https://twitter.com/AdamMGrant/status/1439246386529247239</a></p>
+<p>You’ll see that Michelle works hard, but she has learned over the years that to stay in the academic race that she has to create a good balance between work and home life, and you should too. Here are some examples of things that Michelle does.</p>
+<ul>
+<li>She aims to fully disconnect from email over the weekends and tries to limit emailing in the evenings.</li>
+<li>Michelle’s family and close friends are important to her, and she spends regular time with them. She makes spending time with her elderly parents in the USA a real priority; with regular periods of working remotely outside of term.</li>
+<li>Michelle takes regular holidays where she fully disconnects from email and work.</li>
+<li>After too many years of overworking, Michelle has made it a goal to adjust her schedule to avoid the stereotypical overworking done by academia. She limits her working to normal number of full-time hours as much as possible. Sometimes, she must make difficult choices about what work can and cannot fit into that amount of time.</li>
+<li>It is important that you also take regular breaks. You should be taking all your annual leave each year and regularly finding ways to recharge. Being refreshed will make your work more productive and it will avoid burnout.</li>
+<li>Occasionally, Michelle finds some tweets that express some useful ideas in Academia. Here are some of her recent favourites.</li>
+<li>Here is a recent video with advice from doctoral students in Cambridge about how to support your mental health as a graduate student: <a href="https://www.youtube.com/watch?v=3qzbFPCZAGI" class="uri">https://www.youtube.com/watch?v=3qzbFPCZAGI</a></li>
+</ul>
+
+</div>
+</div>
+            </section>
+
+          </div>
+        </div>
+      </div>
+<a href="supervision-submissions.html" class="navigation navigation-prev " aria-label="Previous page"><i class="fa fa-angle-left"></i></a>
+<a href="support-networks.html" class="navigation navigation-next " aria-label="Next page"><i class="fa fa-angle-right"></i></a>
+    </div>
+  </div>
+<script src="libs/gitbook-2.6.7/js/app.min.js"></script>
+<script src="libs/gitbook-2.6.7/js/clipboard.min.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-search.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-sharing.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-fontsettings.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-bookdown.js"></script>
+<script src="libs/gitbook-2.6.7/js/jquery.highlight.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-clipboard.js"></script>
+<script>
+gitbook.require(["gitbook"], function(gitbook) {
+gitbook.start({
+  "sharing": {
+    "github": false,
+    "facebook": true,
+    "twitter": true,
+    "linkedin": false,
+    "weibo": false,
+    "instapaper": false,
+    "vk": false,
+    "whatsapp": false,
+    "all": ["facebook", "twitter", "linkedin", "weibo", "instapaper"]
+  },
+  "fontsettings": {
+    "theme": "white",
+    "family": "sans",
+    "size": 2
+  },
+  "edit": {
+    "link": "https://github.com/MEllefson/INSTRUCThandbook/edit/main/10-balancedworkloads.Rmd",
+    "text": "Edit"
+  },
+  "history": {
+    "link": null,
+    "text": null
+  },
+  "view": {
+    "link": "https://github.com/MEllefson/INSTRUCThandbook/blob/main/10-balancedworkloads.Rmd",
+    "text": null
+  },
+  "download": null,
+  "search": {
+    "engine": "fuse",
+    "options": null
+  },
+  "toc": {
+    "collapse": "subsection"
+  }
+});
+});
+</script>
+
+</body>
+
+</html>

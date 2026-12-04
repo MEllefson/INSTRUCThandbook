@@ -1,111 +1,144 @@
-# ETHICS
-  
-It is important that ethical decision-making occurs throughout the research process. INSTRUCT Lab projects incorporate good ethical practices throughout the project. For tips on good ethical decision-making see the DECIDE Framework (Shaw et al., 2025, https://doi.org/10.31234/osf.io/c8ert)
-Image from: https://bsky.app/profile/hshawberry.bsky.social/post/3ltj6prrjp225 
+# SUPERVISIONS
 
-## Ethical Review
-Regardless of whether you are using existing data or collecting new data, it’s critical that you are aware of the ethical guidelines for research with human subjects. It is expected that you are aware and will comply with these guidelines. Please see:
-* Revised Ethical Guidelines for Educational Research (2018) of the British Educational Research Association (BERA) at https://www.bera.ac.uk/publication/ethical-guidelines-for-educational-research-2018;
-* The guidelines published by the Cambridge University Psychology Research Ethics Committee at https://www.bio.cam.ac.uk/psyres, which includes links to the published guidelines of the British Psychological Society (BPS) at https://www.bps.org.uk/news-and-policy/bps-code-ethics-and-conduct;
-* In addition, see the American Psychological Association’s (APA) Ethics Office at http://www.apa.org/ethics/.
+You are building a professional collaboration with your supervisor. The most successful way to develop this professional relationship is to view it more as creating a trusted partnership than as an imbalanced teacher-student one. Approach your work and your interactions with your supervisor in a professional way, using professional skills to make things work effectively. You can read some tips from Tom Hopwood here: https://nickhop.wordpress.com/2013/05/12/top-10-ways-to-annoy-your-phd-supervisors.
 
-### All INSTRUCT projects require ethical review
+## One-to-One Supervision Time
 
-You will need to submit the project for ethical review to the Faculty of Education’s Ethics Committee or Cambridge Psychology Ethics Committee (whichever is more appropriate for the study). If you are using existing data, then your submission will be simpler, but you’ll still need to link to the ethics approval from the original project. 
-* Faculty of Education: https://www.vle.cam.ac.uk/course/view.php?id=252992 
-* Cambridge Psychology Ethics Committee: https://www.bio.cam.ac.uk/psyres
+The system at Cambridge is embedded in the ethos that you are the driver of your education journey and that your supervisors partner with you along the way. In general, your supervisors are here to put you on the road to more independent research. Your interaction with your supervisors will be much like the words of Nanny McFee (in the film with the same name) 
 
-Do note that Hale/Michelle will need to review and approve your Ethics forms before they are submitted. This process often takes longer than most students anticipate, so do plan ahead and start working on these early. Michelle reviews ethics applications regularly in as part of her membership on these university committees: (1) University Psychology Ethics Committee; (2) Psychology & Education Master’s Ethics Committee; (3) Faculty of Education Ethics Panel, and (4) School of Humanities and Social Sciences (former member). Given these roles, she is pedantic about the ethics submissions that come from INSTRUCT. Hale/Michelle will not compromise ethical standards to meet a deadline that hasn’t been prepared for in advance.
+When you need me, but do not want me, then I will stay. 
+When you want me, but do not need me, then I have to go. 
+(Nanny McFee)
 
-#### Templates
-We are developing some templates for INSTRUCT information letters and consent forms. It’s important to remember that all documents that you produce for your research project need to comply with the University Identity Guidelines (see the University Identity section in the INSTRUCT Writing & Dissemination Handbook).
+Part of that ethos is that you take in the vast number of opportunities for you to grow beyond what can be offered directly from your supervisor. It means that a lot of your learning is going to be independent from your supervisor – with them becoming more like a check in point to give you feedback along the way. 
 
-#### DBS Checks
-If you plan to conduct research with children in the United Kingdom, then you will need to have a background check conducted by the Disclosure & Barring Service (https://www.gov.uk/government/organisations/disclosure-and-barring-service). You can find more information about this on your degree Moodle pages. 
+Because of that ethos and the vast number of resources available at Cambridge, you have a very limited number of supervision hours. Here is a breakdown by degree as set out by the relevant committees.
 
-### Ethical review is NOT ethical approval
+Undergraduate Dissertations
+* 6 x 1-hour
+* Usually 2 supervisions in Michaelmas, 3 in Lent and 1 in Easter
 
-Whether your project is reviewed through the Faculty of Education or the Cambridge Psychology Ethics Committee, a review does not equate to an approval. The reason is that the ethics committee is limited in any one review by what you present and their current knowledge. As such, from a legal point of view, ethical applications are only reviewed. Any formal correspondence that you share with participants and any dissemination must clarify that your ethics was ‘reviewed’ and not approved. 
+MPhil/MEd	9 x 1-hour (see route for more details)
+* Usually 3 supervisions per term
 
-## Data Protection & Integrity
+Doctorate	
+* 15 x 1-hour
+* Usually 4 supervisions per term and 3 supervisions during Long Vacation
 
-One aspect of research ethics that can get overlooked is how the data are treated after they are collected. It is important that you look after and protect the data – adhering to practices that keep the data’s integrity and confidentiality. 
+1 Pro-rated for part-time students; total number across all supervisions (this time will be split if you are jointly supervised)
+2 Each FTE doctoral student contributes 3 meetings per year to allow for regular INSTRUCT meetings and other workshops/seminars (usually about 30-35 90-minute meetings per academic year)
 
-It’s important that you de-identify your data as soon as possible. All data that you share with others should be de-identified. Further, if you share data beyond INSTRUCT, then it is good to add in further protections – both in the data file and how you write about your participants (e.g., not giving specific cities or counties where the data are collected). You should develop a data management plan before you start to collect your data (see Create a Data Management Plan below). 
+### Shadow time is the work to prepare for your supervision.
 
-A great resource for getting your data ready to be shared openly is:
-• Towse, A. S., Ellis, D. A., & Towse, J. N. (2021). Making data meaningful: Guidelines for good quality open data. The Journal of Social Psychology, 161, 395-402. https://doi.org/10.1080/00224545.2021.1938811
+Your supervisor is allocated a limited amount of time in their workload for all the tasks that support your supervision time (basically only 1 hour for each 1 hour of supervision). In that time, they complete:
+* general preparation for your supervision
+* reading your supervision notes, planning for the supervision based on topics you wish to discuss.
+* support related to your ethics and risk assessment submissions.
+* reading your drafts/outlines
+* providing feedback to your drafts/outlines
+* approval of titles
+* reading & archiving emails
+* ad hoc meetings or any other meetings outside of your supervisions or INSTRUCT meetings.
 
-### Data/results are not yours alone
+### Additional supervision time
 
-It can often be the case that the work that we do with the data makes us feel as though we are the owners of it. In truth, the data are not owned by you, even if you are the holder of its intellectual property (see next section). The data that you have in your research are always due to others. That could be participants, funders, your supervisor, university, etc. View yourself at the steward of the dataset and that will help you make good choices along the way about how to look after and share it.
+The short answer is NO. 
 
-If you are using data that you collected yourself, then you are the holder of the intellectual property rights and you will have the rights and responsibility to make good decisions to look after and share your data later. 
+Doctoral students will find that they need less supervision during fieldwork but more when approaching deadlines or the viva. However, the total number/hours of supervisions are set and can only be increased in the most exceptional of circumstances. You have limited time you should plan carefully about how you will use it. Please note – imminent deadlines or routine extensions are not considered exceptional circumstances). Student support documents alone are not grounds for an automatic increase in supervision time (see https://www.disability.admin.cam.ac.uk for more information).
 
-If there are any funders of your research, then you need to acknowledge that funding in any dissemination (use logos for talks/slides/posters).
+Where possible, get support from the vast number of resources at Cambridge first before asking your supervisor (this facilitates your growing independence). Make your supervision time and support focused on the things that you can’t figure out on your own or through the support of others.
 
-### Using INSTRUCT databases
-If you are using an INSTRUCT database, then you are not the holder of the intellectual property. Any sharing and dissemination of the data relies on you adhering to the principles from the study that funded the research. The data you use will be the result of a lot of funding (hundreds of thousands of pounds) and a lot of other people have contributed to the project so that you can use the data. 
+Keep your supervision time as focused on research as possible. Any administration about your degree or other support is offered through your College – so talk to your College Tutor when you need support beyond the research and skills expertise of your supervisor. Another option for issues beyond research is the administrator for your course (see the Higher Degrees Office, Undergraduate Office, etc.)
 
-You will have key responsibilities if you use a database.
-* Always suitably acknowledge the funding and others' contributions.
-* Adhere to the guidelines and data protection protocols for the project that produced the database.
-* Keep detailed notes and share them along with your data analyses and thesis/dissertation so that others can build on your work later. 
+Undergraduate students who need extra support could contact their Director of Studies to see if your College can pay for additional supervision time (the supervision system for graduates and undergraduates are administered in different ways …).
 
-At a minimum you should keep very detailed notes of what you did so that others can replicate it later. As we move forward, the goal is to upload any notes, data, R code and final thesis/dissertation submissions to an OSF site so that other INSTRUCT members who come after you can benefit. Hale/Michelle will usually encourage you to pursue a publication based on these data / analyses, but if you are not interested in that, then there will be sufficient detail for your work to be taken forward by others. To ensure that this procedure is followed, Hale/Michelle will not provide feedback on to-be-submitted work until all appropriate files have been uploaded to your private Teams® channel and/or OSF project page.
+### Extensions
 
-### GDPR legislation 
+The supervision limits above are set and can’t be increased because of extensions. If you want to move your supervisions because of an extension, then that might be possible depending on the time of year. For example, the Faculty / University (and INSTRUCT) policy is for no supervisions to occur in August. Changes outside of term might not always be possible, depending on Hale/Michelle’s schedules.
 
-In addition, there is EU recent legislation (GDPR: General Data Protection Regulations) that will be relevant to INSTRUCT data. It’s important to get familiar with this legislation and what you need to do for your data storage to comply with it. One key thing to consider as a researcher is the difference between personal and sensitive data and how the inclusion of either one in your dataset impacts how you store/handle it. Some GDPR resources are: 
-* https://www.information-compliance.admin.cam.ac.uk/data-protection/guidance/research 
-* https://www.information-compliance.admin.cam.ac.uk/data-protection
-* https://mrc.ukri.org/news/blog/gdpr-research-changes/
+### Fourth year doctoral students
 
-### Create a data management plan
+The university’s latest submission deadline for students is 30th September of the 4th year of doctoral study (pro-rated for part-time study). However, most funders will not fund the 4th year of doctoral study. As such, before you count on being able to continue doctoral study into a 4th year, be sure to carefully consult the regulations of your funder. 
 
-It is likely given current INSTRUCT research that your data will contain either personal and/or sensitive information about your participants. There are special guidelines for handling personal sensitive data. Before you start collecting data, it is important for you to create a plan for securely storing and accessing your data in a way that will help foster confidentiality.
+The Faculty’s current policy is for supervisors of doctoral students in the 4th year (full-time, 6th year for part-time) to automatically get time on their workloads to offer the number of supervisions (18 one-to-one meetings for full-time doctoral students, 9 one-to-one meetings for part-time). Fourth year students should be aware that working up to the university deadline (30th September at the end of the 4th year) has consequences because there are no supervisions in August and Michelle is often on holiday in September. As such, there is not as much of a chance to get feedback during those final weeks before the University deadline. It is best for 4th year doctoral students to submit their thesis no later than the end of the Easter term. Students in the 4th year should be submitting drafts of their thesis on a regular basis starting at least one year before they plan to submit the full thesis to examiners.
 
-The Office for Scholarly Communication and the Research has some excellent resources and training events for creating a data management plan (see: https://www.data.cam.ac.uk/data-management-guide and https://www.data.cam.ac.uk/data-management-guide/creating-your-data/data-management-plan).
+In exceptional cases, the Faculty / University will grant an extension to the formal deadline (30th September). However, no more than one extension is granted, so if you want to apply for an extension speak with Hale/Michelle as well as your College tutor for advice on how long to request as well as ways that you might need to adjust your thesis to meet any extension that is granted. If a student applies for an extension, supervisions during that extension must be applied for separately after the extension is granted. This application requests time on Hale/Michelle’s workloads to cover supervisions during the extension. If that workload time is not granted, then the Faculty will fill Hale/Michelle’s workloads with other tasks, and they will be unable to offer supervisions.
 
-One thing to remember – the data need to be kept in a secure location. Bringing paper data to coffee shops or storing data in an unlocked cupboard in your flat/accommodation or in your car’s boot is a bad idea. Never put paper data in your checked luggage on an airplane – always take it as carry on. 
+### University resources to support your supervision time
+It’s important to realise that your fees pay for a wide variety of services offered by the University of Cambridge, with the time with your supervisor being only one (rather small) part. Here are just a handful of things that your fees help pay for (and even more in the next section).
+* Lectures (including preparation for the lecture and developing reading lists) –including the university services that lecturers need to make this preparation;
+* The Faculty buildings, including their maintenance, safety and upkeep;
+* Computing and information networks – for you and your supervisor / lecturer;
+* Library services;
+* Support in your College;
+* Counselling and health services;
+* Societies and clubs;
+* Guest lecturers / seminars in the Faculty as well as those in other departments;
+* Plus, various university initiatives and review mechanisms aimed at improving the educational offerings and the university more generally (e.g., there are teaching innovation grants, a Centre for Teaching and Learning to support lecturers/supervisors, a pilot initiative to video record lectures and a large review of examinations);
+* And more!
 
-### Data quality = your reputation
+The University has a vast number of resources and supports that your fees help pay for. Even the most experienced Cambridge person will learn about new initiatives and networks. You’d be surprised what a simple internet search will unearth. In addition, here are some examples of people beyond Hale/Michelle who could help you with specific support or help you find it.
+* The administrator for your course (see the Higher Degrees office or the Undergraduate office)
+* The Education Library an excellent resource AND they are routinely ranked very highly in accessibility by students at all levels. 
+* Other students in INSTRUCT, especially those who have more experience.
+* Your Graduate Tutor (or your College tutorial office more generally)
+* University Counselling Services (or any other mental health services in your Colleges)
+* Academic support services (usually in your College)
+* University Careers Service 
+* Peers on your course
+* PELS (psychology, education and learning sciences) students in the Education Faculty
+* Demonstrators in statistics lectures
+* Other students in the Education Faculty
+* University Personal and Professional Development
+* Office of Scholarly Communication
+* Psychology students in other departments
+- You’ll find psychology students all over the university - e.g., Psychology department, the Cognition and Brain Sciences unit, the Institute of Criminology, Psychiatry, and more! 
+- You can meet them in your College.
+- You can meet them by going to the large number of talks hosted in Departments, Colleges, Centres, Research Groups throughout the year (set up your own personalised notification system at http://talks.cam.ac.uk/) 
+- Other students in your College
+* Statistics Clinic: http://www.statslab.cam.ac.uk/clinic/
+* Cambridge Undergraduate Quantitative Methods (CUQM): http://www.cuqm.cshss.cam.ac.uk
+* Social Sciences Research Methods Programme (SSRMP): http://www.ssrmp.group.cam.ac.uk/
 
-The quality of your dataset influences your reputation. If you keep sloppy data, then others might assume that you are a sloppy researcher. If you can’t keep careful track of your data, then others might assume that you can’t keep track of other details in your study. The more errors in your data, the more others might doubt your research capacity.
+### Practicalities
 
-We are all human and sometimes there are mistakes that can’t be avoided. Here are some tips to try to reduce errors and data loss.
-* digitised and backed up regularly.
-* Keep electronic copies of de-identified versions of your data in as many different locations as possible. 
-* If you have paper data, then digitise it as soon as possible to avoid the paper data getting lost.
-* If you have paper data, then consider making electronic versions of the paper itself (above and beyond entering the data).
-* Automate your data processing as much as possible using R Tidyverse protocols that reduce errors and foster later checking.	•	Keep very detailed notes about what happens when during your research. 
-* If you must enter data by hand:
-- Allow plenty of breaks, to avoid making mistakes.
-- Focus your attention on the data entry, minimise distractions in your area.
-- Do at least one full verification that the initial data entry was correct and at least one random check later.
-- Give yourself some time in between doing the data checks as that makes you more fresh and able to spot errors.
+Your supervisor became an academic because they love research and want to be part of introducing others to research. They do want to spend as much time as possible guiding your research, but the reality of the independent working ethos at Cambridge, the academic workload, and the number of students under each supervisor means that any extra time that you are given from a supervisor comes from their own personal time, including sacrificing family time and their own well-being. Setting you up within a system where you have multiple supports benefits you directly because exposure to those multiple viewpoints is going to make you a better researcher, while at the same time benefitting your supervisor by allowing them the space for appropriate work-life balance (and avoid burnout). Susan Wardell created this useful graphic to help illustrate the many tasks your supervisor is managing on a daily basis.
 
-## Intellectual Property
+When deadlines or important things are going on in your life it can be difficult to see that a supervisor who takes great care trying to balance work and well-being by setting reasonable limits can help you – but it does. Overwhelmed supervisors often produce lower quality feedback and face-to-face supervisions. If your supervisor suffers from ill-health or burnout, then that means getting almost no support while they recover. Or, if they burnout and leave academia altogether then you will not be able to count on their support (or letters of recommendation) after you finish your degree. 
 
-Another element of ethics that often gets overlooked is how we treat the work of others (and by association how INSTRUCT work is treated). It is important for all INSTRUCT members to fully follow intellectual property norms, copyright and use University logos (including those from departments, research centres, and colleges) appropriately. These issues are described in more detail in the INSTRUCT Writing & Dissemination Handbook. 
+## Logistics
 
-## Risk Assessment
+You should expect that your supervisions occur within term time and there are often (but not always) meetings offered during the week just before and/or after term starts. Supervisions outside of term might be granted given exceptional circumstances and should occur on a one-off basis for you individually rather than routinely. 
 
-An important part of conducting any data collection, whether it is conducted at the University of Cambridge or away from Cambridge, is evaluating the potential risks. The university requires that a risk assessment be completed for all student research and for most research projects conducted outside of the University and all research conducted outside of the United Kingdom. Forms and initial guidance are available on the Faculty of Education website. There are further resources available through a variety of university offices and department. Up-to-date links are up on your course Moodle site.
+All graduate supervisions (masters, doctorate) and undergraduate dissertation supervisions are set for 1 hour. 
+Scheduling
 
-Any students applying to work away from Cambridge for more than 2 weeks also have to submit a completed risk assessment, regardless of whether this time away involves data collection or not (https://www.cambridgestudents.cam.ac.uk/your-course/postgraduate-study/your-student-status/work-away).
+Supervisions occur in-person during normal working hours (UK time). To streamline the meeting scheduling process, you book your meetings through YouCanBook.me. If you feel unwell, then your supervisor can change your in-person meeting to online. If you are on fieldwork or working away from Cambridge, then you can book in for online meetings. 
 
-It is important to remember that there are a variety of risks involved with collecting research data. Yes, of course, you need to keep things safe for your participants during the data collection itself, but it’s important to identify risks to your own safety and risks linked to data protection and data management. You should also consider how you will protect any vulnerable participant populations and how any potential misuse of open access data is prevented. 
+During peak supervision times – usually at the beginning or end of term, it can often be the case that Hale/Michelle’s first availability is two weeks in the future – so it’s a good idea to plan ahead and think about your own deadlines so that you can set up supervisions that complement your progress and deadlines. However, as Michelle/Hale have a finite number of spaces, please only book your meetings if you are confident that you will have work for feedback. Booking and then cancelling meetings has a negative impact on others in the lab.
 
-Hale/Michelle must review and approve your Risk Assessment forms before submission. Completing a risk assessment often takes longer than students anticipate, so be sure that you start working on it early to avoid trying to submit something rushed at the end. Michelle will not compromise on yours or participants safety to meet a deadline that hasn’t been prepared for in advance.
+### Long Vacation
 
-## Submitting Completed Forms
+There is one exception to the rule of supervisions being in term only – and that is their occurrence during what Cambridge calls the Long Vacation (the time between the end of the Easter term in mid-June to the start of the Michaelmas term in early October). That 3-month gap is far too long for doctoral students to go without support. There are limited days on which supervisions occur throughout the summer.
 
-When and where to submit ethics and risk assessment forms will differ depending on the course that you are studying. Check on the Moodle site for your course or ask your course administrator if you have queries about the logistics of submission.
+### No supervisions in August
 
-### Get feedback before submitting
+The Faculty of Education follows a University policy that no supervisions are offered in August. It is so that supervisors can focus on research. No exceptions are made to this No-August-Supervisions policy. 
 
-Remember – all ethics and risk assessment forms should be submitted to Hale/Michelle well enough before a deadline so that she can give feedback and ask questions needed to co-sign your form. You should plan to get feedback about your ethical documents and risk assessments as part of your supervision time and not over email. Master’s students need to plan ahead so that they are having discussions about these submissions as part of those they do in the lead up to Essay 2 submissions. 
+### Extensions
 
-### Recruiting participants
-Once your ethical checklist has been lodged with the Faculty and your Risk Assessment has been approved, then you are okay to start data collection. However, sometimes recruitment can be challenging. You can talk to others in INSTRUCT, including during meetings to get tips and ideas for successful/ethical recruitment. 
+In exceptional circumstances, students might be granted an extension to an assignment deadline. When that extension is granted, the Senior Examiner or Chair of Examiners will clarify that the extension does not automatically come with an extended timeline for supervisions. That means that if your deadline is extended to outside of term that you can’t automatically expect supervisions to go outside of term. If you feel that yours is an exceptional of exceptional circumstances, then you can request permission for this extension. That permission is not granted by your supervisor; the specific person to request such permissions will vary from course to course.
+
+## Getting permission to work away from Cambridge
+
+The University expects that full-time master’s students are working in Cambridge during term and that full-time doctoral students are fully based in Cambridge. If you are planning to be away from Cambridge, then it is important that you follow university policies and procedures. For more details see: https://www.cambridgestudents.cam.ac.uk/your-course/postgraduate-study/your-student-status/work-away.
+
+Doctoral students planning to work for more than 2 weeks away from Cambridge, then you must make a formal application to do so (currently through CamSIS). Due to UK Home Office regulations, following this procedure is critically important if you are on a Tier 4 visa. 
+
+This application requires a completed risk assessment and approval from your supervisor, the Faculty, and your College. These approvals do take some time, so if you are planning to work away, then it is important that you begin the process early.
+
+Working away from Cambridge is an option only open to graduate students, and generally only doctoral students.
+
+Doctoral students planning to work away from Cambridge should consider how this working away affects their academic and professional goals. Spending time away from Cambridge can disrupt connections with your network and could mean that you have less access to resources important to your research. Extended periods away mean that you are unable to take up some Cambridge opportunities like supervising undergraduate students or attending local conferences/talks. Doctoral students working away from Cambridge for more than a month should plan to have a fieldwork supervisor. It is a great way for you to expand your network and it acts as a local check-in point.
+
+It is INSTRUCT policy that you should spent the minimum amount of time necessary away from Cambridge during your fieldwork. Hale, Michelle and your emergency contacts should have each other’s contact details. While you are away, you should be making regular contact with Hale, Michelle and INSTRUCT. Postgraduate students who work away should make every effort to attend INSTRUCT meetings virtually, or at a minimum listen to the recordings each week. In addition, plan to have regular online supervisions with Hale/Michelle. Do remember, supervisions are offered during normal working hours UK time, so you might end up having to schedule a supervision at an unsocial hour in the time zone where you are doing fieldwork.
